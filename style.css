@@ -1,0 +1,180 @@
+/* في ملف styles.css */
+.match-text {
+    fill: #FF416C;
+    font-family: 'Arial Black', sans-serif;
+    font-weight: 900;
+    
+    /* ⬆️ حجم الخط الكبير الذي تريده */
+    font-size: 150px; 
+    
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.4));
+}
+/* تنسيق body يبقى كما هو */
+body {   
+    margin: 0;
+    background-color: #333;
+    color: white;
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.ar2 ,.pt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    line-height: 1;
+}
+.pt p{
+    margin: 0;
+    font-size: 100px;
+}
+
+.ptp, .ar1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 100px;
+}
+
+.ptp img{
+    height: 500px;
+    width: 350px;
+    position: absolute;
+    border-radius: 25px;
+}
+
+.imgs{
+    position: relative;
+}
+.m{
+    left: 60%;
+    transform: skewY(10deg);
+    z-index: 1;
+}
+.a{
+    left: 9%;
+    transform: skewY(-10deg);
+}
+.t{
+    left: 35%;
+    top: 30px;
+}
+
+.myModel {
+    width: 400px;
+    height: 500px;
+}
+
+.ar3{
+    margin-top: 30%;
+    display: flex;
+}
+.post{
+    display: flex;
+    flex-direction: column;
+}
+
+.post p{
+    background-color: rgba(255, 255, 255, 0.115);
+    border-radius: 25px;
+    padding: 30px;
+    width: 30%;
+}
+
+.p2, .p4{
+    align-self: flex-end;
+    margin-right: 30px;
+}
+
+.p1, .p2, .p3{
+    margin-left: 30px;
+    margin-bottom: 500px;
+}
+
+
+.ar4{
+    width: 2500px;
+    background-color: bisque;
+    border-radius: 30px;
+}
+.mww{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20%;
+    font-size: 80px;
+    line-height: 0.9;
+    margin-bottom: 400px;
+}
+
+.mww span{
+    font-size: 100px;
+}
+
+.mww span:nth-child(1){
+    transform: rotate(5deg);
+    color: black;
+}
+.mww span:nth-child(2){
+    color: #FF416C;
+    font-weight: 900;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.mww span:nth-child(3){
+    transform: rotate(-5deg);
+}
+
+.bottels{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+
+#modell{
+    width: 400px;
+    height: 500px;
+}
+
+
+.bottels model-viewer:nth-child(1){
+    transform: rotate(-15deg);
+} 
+.bottels model-viewer:nth-child(2){
+    transform: rotate(15deg);
+} 
+
+.ourc{
+    position: relative;
+    width: 100%;
+}
+.ourCat{
+    display: flex;
+    gap: 3px;
+}
+
+.ourCat p{
+    background-color: silver;
+    border-radius: 30px;
+    width: 500px;
+}
+
+.ourCat p:hover{
+    background-color: #FF416C;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+
+
